@@ -855,6 +855,11 @@
     "file": "msp/v20180319/api.json"
   },
   {
+    "product": "nexa",
+    "version": "2026-07-13",
+    "file": "nexa/v20260713/api.json"
+  },
+  {
     "product": "nlp",
     "version": "2019-04-08",
     "file": "nlp/v20190408/api.json"
