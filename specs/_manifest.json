@@ -375,6 +375,11 @@
     "file": "cmq/v20190304/api.json"
   },
   {
+    "product": "cmr",
+    "version": "2018-03-17",
+    "file": "cmr/v20180317/api.json"
+  },
+  {
     "product": "cms",
     "version": "2019-03-21",
     "file": "cms/v20190321/api.json"
